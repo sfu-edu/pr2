@@ -1,0 +1,75 @@
+:root {
+    --blue: #0d45e1;
+    --grain: url("../img/grain.svg");
+}
+* { box-sizing: border-box; }
+body {
+    width: min(1100px, 92%);
+    margin: 0 auto 60px;
+    background: #efe7d8 var(--grain);
+    color: #1e1d1a;
+    font: 16px/1.5 Arial, sans-serif;
+}
+header, footer, .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+header {
+    border-bottom: 2px solid;
+    padding: 14px 0;
+    font: bold 14px monospace;
+    text-align: right;
+}
+header strong { font: 900 36px Arial; letter-spacing: -3px; }
+span, em { color: var(--blue); }
+h1, h2 { letter-spacing: -.055em; line-height: 1.05; }
+h1 { font-size: clamp(40px, 7.8vw, 90px); }
+h2 { font-size: 32px; margin: 0; }
+.layout, #plans { display: grid; grid-template-columns: 1.1fr 1fr; }
+.layout { margin-bottom: 44px; box-shadow: 0 8px 20px #49372118; }
+section, article, aside { padding: clamp(18px, 3vw, 36px); background: #fffdf6 var(--grain); }
+aside {
+    color: white;
+    background-color: var(--blue);
+    position: relative;
+}
+aside::before {
+    content: "";
+    position: absolute;
+    width: 132px;
+    height: 30px;
+    background: #e3d4b9cc var(--grain);
+    top: -12px;
+    right: 12%;
+    transform: rotate(-6deg);
+}
+small { font: bold 14px monospace; letter-spacing: 2px; }
+#amount { font-size: 58px; margin-top: 12px; }
+#profile, article { white-space: pre-line; }
+.row {
+    width: 100%;
+    background: none;
+    color: inherit;
+    font: inherit;
+    border: none;
+    border-top: 1px solid #8886;
+    padding: 11px 0;
+    text-align: left;
+}
+aside .row { border-color: #ffffff66; }
+strong { white-space: nowrap; }
+button.row { padding: 14px 10px; cursor: pointer; }
+button:hover { background: #eee7d9; }
+button[aria-pressed=true] { background: var(--blue); color: white; }
+footer { padding: 18px 10px; border-top: 2px solid; font-size: 19px; }
+summary { cursor: pointer; margin: 18px 0 10px; }
+#plans { grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+article { padding: 20px; border-top: 4px solid var(--blue); line-height: 1.9; }
+article::first-line { font-size: 20px; font-weight: bold; color: var(--blue); }
+@media (max-width: 800px) {
+    .layout, #plans { grid-template-columns: 1fr; }
+    footer { font-size: 16px; }
+    body { font-size: 15px; }
+}

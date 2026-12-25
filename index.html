@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мобильный оператор — Практическая работа №2</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/models.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/app.js"></script>
+</head>
+<body>
+    <header><strong>DESC<span>✳</span></strong> Практическая работа №2</header>
+    <main>
+        <h1>Мобильный <em>оператор</em></h1>
+        <div class="layout">
+            <section>
+                <h2>Абоненты</h2>
+                <p>Выберите клиента, чтобы увидеть расчёт за месяц.</p>
+                <div id="clients"></div>
+                <footer>Всего начислено <strong id="sum"></strong></footer>
+            </section>
+            <aside aria-live="polite">
+                <small>СЧЁТ ЗА МЕСЯЦ</small>
+                <h2 id="amount"></h2>
+                <p id="profile"></p>
+                <div id="charges"></div>
+                <details>
+                    <summary>Сравнить тарифы при том же расходе</summary>
+                    <div id="comparison"></div>
+                </details>
+            </aside>
+        </div>
+        <h2>Условия тарифов</h2>
+        <div id="plans"></div>
+        <p>К абонентской плате прибавляется стоимость услуг сверх пакета. Интернет учитывается с точностью до 0,01 ГБ.</p>
+    </main>
+</body>
+</html>
